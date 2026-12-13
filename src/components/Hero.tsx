@@ -43,32 +43,33 @@ export default function Hero() {
             </span>
           </div>
 
-          <div className="bg-surface p-6 sm:p-8 font-mono text-sm leading-relaxed">
+          <div className="bg-surface p-5 font-mono text-sm leading-normal">
             <div className="text-muted mb-1">
               $ cat /sys/developer/identity
             </div>
 
-            <div className="flex items-center gap-5 mb-4">
-              <div className="flex-1">
-                <span className="text-terminal-green text-3xl sm:text-4xl font-bold">
+            <div className="flex items-center justify-between gap-3 sm:gap-5 mb-3">
+              <div className="min-w-0">
+                <span className="text-terminal-green text-xl sm:text-4xl font-bold">
                   {typed}
                 </span>
-                <span className="text-terminal-green animate-blink text-3xl sm:text-4xl">
+                <span className="text-terminal-green animate-blink text-xl sm:text-4xl">
                   _
                 </span>
               </div>
               <Image
-                src="/manasva_headshot.png"
-                alt="Manasva Katyal"
-                width={700}
-                height={700}
-                className="w-36 h-36 sm:w-40 sm:h-40 rounded-full border-2 border-terminal-dark/40 object-cover"
-                priority
+                src="/warg-flight-test.jpg"
+                alt="Manasva standing beside a WARG UAV on an airfield"
+                width={1152}
+                height={768}
+                sizes="(max-width: 639px) 112px, (max-width: 1023px) 224px, 352px"
+                className="aspect-[8/5] w-28 shrink-0 rounded-md border border-terminal-dark/40 object-cover sm:w-56 lg:w-[22rem]"
+                preload
               />
             </div>
 
             <div className="text-muted mb-1">$ cat /proc/status</div>
-            <div className="text-foreground mb-4">
+            <div className="text-foreground mb-3">
               3rd Year Computer Science @ University of Waterloo
               <br />
               <span className="text-terminal-dim">
@@ -77,7 +78,7 @@ export default function Hero() {
             </div>
 
             <div className="text-muted mb-1">$ cat /proc/interests</div>
-            <div className="flex flex-wrap gap-2 mb-4">
+            <div className="flex flex-wrap gap-2 mb-3">
               {[
                 "embedded-systems",
                 "distributed-systems",
@@ -96,7 +97,7 @@ export default function Hero() {
             </div>
 
             <div className="text-muted mb-1">$ cat /proc/awards</div>
-            <div className="text-foreground mb-4">
+            <div className="text-foreground mb-3">
               🏆 Schulich Leader Scholarship — Most prestigious STEM scholarship
               for Canadian undergraduates
             </div>
