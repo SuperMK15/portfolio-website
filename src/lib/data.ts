@@ -1,6 +1,17 @@
 export const projects = [
   {
     id: 1,
+    name: "UWARG Helios VTOL Hybrid",
+    terminal_name: "helios_vtol",
+    image: "/helios_vtol.png",
+    description:
+      "Helios is an all-composite hybrid VTOL UAV (12 kg MTOW) with four lift motors and a rear pusher propeller. I led system architecture, electrical design, avionics integration, and flight testing while advising on aerodynamic and airframe design.",
+    tags: ["ardupilot", "dronecan", "controls", "pid", "fft", "electrical-harnessing", "composites", "aerodynamic-design"],
+    source_code: "https://github.com/UWARG/ardupilot-params/blob/main/helios_vtol.param",
+    demo: "https://www.youtube.com/watch?v=Np6KW1eaPng",
+  },
+  {
+    id: 2,
     name: "UWARG ZeroPilot",
     terminal_name: "zeropilot",
     image: "/zeropilot.png",
@@ -11,7 +22,7 @@ export const projects = [
     demo: "https://www.youtube.com/watch?v=xD9T_sf2wwk",
   },
   {
-    id: 2,
+    id: 3,
     name: "Using ANNs to Measure Photometric Redshifts",
     terminal_name: "photoz_ann",
     image: "/photoredshift.png",
@@ -21,7 +32,7 @@ export const projects = [
     pdf: "https://drive.google.com/file/d/1YwQ7B9eATSoJ0vtQPd-kzHGHHeeipQoG/view",
   },
   {
-    id: 3,
+    id: 4,
     name: "Analysis of Cost Functions for ANNs",
     terminal_name: "costfuncs_ann",
     image: "/costfuncs.png",
@@ -31,7 +42,7 @@ export const projects = [
     pdf: "https://drive.google.com/file/d/1Oj0iTWaKzmvsy4kuwETxS2l28agQdVGA/view?usp=sharing",
   },
   {
-    id: 4,
+    id: 5,
     name: "HCP (Hardware Context Protocol)",
     terminal_name: "hcp",
     image: "/hcp.jpg",
@@ -42,7 +53,7 @@ export const projects = [
     demo: "https://www.youtube.com/watch?v=Zj-G-9aPG8w",
   },
   {
-    id: 5,
+    id: 6,
     name: "OpenAgentCLI",
     terminal_name: "openagentcli",
     image: "/openagentcli.png",
@@ -52,7 +63,7 @@ export const projects = [
     source_code: "https://github.com/SuperMK15/OpenAgentCLI",
   },
   {
-    id: 6,
+    id: 7,
     name: "Sensor Fusion Workshop",
     terminal_name: "sensor-fusion-workshop",
     image: "/sensor-fusion.png",
@@ -63,7 +74,7 @@ export const projects = [
     pdf: "https://drive.google.com/drive/folders/1uJTYJ5P7zC7NB3LOnxZfa1VnnWiUh6cI?usp=sharing",
   },
   {
-    id: 7,
+    id: 8,
     name: "Drone Tuning",
     terminal_name: "drone-tuning",
     image: "/drone-tuning.jpg",
@@ -73,7 +84,7 @@ export const projects = [
     pdf: "https://uwarg-docs.atlassian.net/wiki/x/DACM2w",
   },
   {
-    id: 8,
+    id: 9,
     name: "ELRS Link PCB",
     terminal_name: "elrs-link-pcb",
     image: "/elrs-link-pcb.png",
@@ -84,7 +95,7 @@ export const projects = [
     pdf: "https://github.com/SuperMK15/ELRS_Link_PCB/blob/main/ELRS_Link.pdf",
   },
   {
-    id: 9,
+    id: 10,
     name: "12S Servo 5V2 Buck PCB",
     terminal_name: "12s-servo-buck-pcb",
     image: "/12s-servo-buck-pcb.png",
@@ -95,7 +106,7 @@ export const projects = [
     pdf: "https://github.com/SuperMK15/12S_Servo_5V2_Buck_PCB/blob/main/Helios_12S_Servo_5V2_Buck.pdf",
   },
   {
-    id: 10,
+    id: 11,
     name: "ARC Reactor PCB",
     terminal_name: "arc-reactor-pcb",
     image: "/arc-reactor-pcb.png",
@@ -106,7 +117,7 @@ export const projects = [
     pdf: "https://github.com/SuperMK15/ARC_Reactor_PCB/blob/main/Arc_Reactor_PCB.pdf",
   },
   {
-    id: 11,
+    id: 12,
     name: "WATIsGrass: UW Tunnels",
     terminal_name: "watisgrass",
     image: "/watisgrass.png",
@@ -117,7 +128,7 @@ export const projects = [
     demo: "https://watisgrass.vercel.app/",
   },
   {
-    id: 12,
+    id: 13,
     name: "GitAgent",
     terminal_name: "gitagent",
     image: "/gitagent.png",
@@ -128,7 +139,7 @@ export const projects = [
     demo: "https://gitagent.streamlit.app/",
   },
   {
-    id: 13,
+    id: 14,
     name: "AI ATC",
     terminal_name: "ai-atc",
     image: "/ai-atc.png",
@@ -139,7 +150,7 @@ export const projects = [
     demo: "https://ai-atc.vercel.app/",
   },
   {
-    id: 14,
+    id: 15,
     name: "OCMC Participant Portal",
     terminal_name: "ocmc-portal",
     image: "/ocmc.png",
@@ -149,7 +160,7 @@ export const projects = [
     demo: "https://www.ontariocmc.ca/",
   },
   {
-    id: 15,
+    id: 16,
     name: "Stud.AI - AI Study Tool",
     terminal_name: "studai",
     image: "/studai.png",
@@ -160,7 +171,7 @@ export const projects = [
     demo: "https://studai-8en7.onrender.com/",
   },
   {
-    id: 16,
+    id: 17,
     name: "Arduino Projects",
     terminal_name: "arduino-projects",
     image: "/arduino.png",
@@ -170,7 +181,7 @@ export const projects = [
     source_code: "https://github.com/SuperMK15/hardware-projects/",
   },
   {
-    id: 17,
+    id: 18,
     name: "WorkSheeps - AI Powered Markbook",
     terminal_name: "worksheeps",
     image: "/worksheeps.png",
@@ -181,7 +192,7 @@ export const projects = [
     demo: "https://worksheeps.tech/",
   },
   {
-    id: 18,
+    id: 19,
     name: "SpriteSheet Maker",
     terminal_name: "spritesheet-maker",
     image: "/spritesheet-maker.png",
@@ -192,7 +203,7 @@ export const projects = [
     demo: "https://spritesheetmaker.onrender.com/",
   },
   {
-    id: 19,
+    id: 20,
     name: "SFML 2D Legend of Zelda Style Game",
     terminal_name: "loz-game",
     image: "/loz.png",
@@ -202,7 +213,7 @@ export const projects = [
     source_code: "https://github.com/SuperMK15/SFML-LoZ-Game/",
   },
   {
-    id: 20,
+    id: 21,
     name: "Aviation Weather App",
     terminal_name: "aviation-weather",
     image: "/avia.png",
@@ -213,7 +224,7 @@ export const projects = [
     demo: "https://aviation-weather-app.onrender.com/",
   },
   {
-    id: 21,
+    id: 22,
     name: "UWaterloo CSC Trivia Night Application",
     terminal_name: "csc-trivia",
     image: "/csc-trivia.png",
@@ -224,7 +235,7 @@ export const projects = [
     demo: "https://csc-trivia-app.onrender.com/",
   },
   {
-    id: 22,
+    id: 23,
     name: "Canada Chess Parent & Teacher Portal",
     terminal_name: "chess-portal",
     image: "/canadachess.png",
@@ -234,7 +245,7 @@ export const projects = [
     demo: "https://client.canadachess.ca/",
   },
   {
-    id: 23,
+    id: 24,
     name: "Food4Kids Inventory Management System",
     terminal_name: "food4kids",
     image: "/food4kids.png",
@@ -244,7 +255,7 @@ export const projects = [
     source_code: "https://github.com/SuperMK15/Food4Kids/",
   },
   {
-    id: 24,
+    id: 25,
     name: "IB Results Checker",
     terminal_name: "ib-results",
     image: "/selenium.png",
