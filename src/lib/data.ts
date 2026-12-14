@@ -1,17 +1,6 @@
 export const projects = [
   {
     id: 1,
-    name: "UWARG Helios VTOL Hybrid",
-    terminal_name: "helios_vtol",
-    image: "/helios_vtol.png",
-    description:
-      "Helios is an all-composite hybrid VTOL UAV (12 kg MTOW) with four lift motors and a rear pusher propeller. I led system architecture, electrical design, avionics integration, and flight testing while advising on aerodynamic and airframe design.",
-    tags: ["ardupilot", "dronecan", "controls", "pid", "fft", "electrical-harnessing", "composites", "aerodynamic-design"],
-    source_code: "https://github.com/UWARG/ardupilot-params/blob/main/helios_vtol.param",
-    demo: "https://www.youtube.com/watch?v=Np6KW1eaPng",
-  },
-  {
-    id: 2,
     name: "UWARG ZeroPilot",
     terminal_name: "zeropilot",
     image: "/zeropilot.png",
@@ -22,27 +11,18 @@ export const projects = [
     demo: "https://www.youtube.com/watch?v=xD9T_sf2wwk",
   },
   {
+    id: 2,
+    name: "UWARG Helios VTOL Hybrid",
+    terminal_name: "helios_vtol",
+    image: "/helios_vtol.png",
+    description:
+      "Helios is an all-composite hybrid VTOL UAV (12 kg MTOW) with four lift motors and a rear pusher propeller. I led system architecture, electrical design, avionics integration, tuning/filter design and flight testing while advising on aerodynamic design.",
+    tags: ["ardupilot", "dronecan", "controls", "pid", "notch-filters", "electrical-harnessing", "composites", "aerodynamic-design"],
+    source_code: "https://github.com/UWARG/ardupilot-params/blob/main/helios_vtol.param",
+    demo: "https://www.youtube.com/watch?v=Np6KW1eaPng",
+  },
+  {
     id: 3,
-    name: "Using ANNs to Measure Photometric Redshifts",
-    terminal_name: "photoz_ann",
-    image: "/photoredshift.png",
-    description:
-      "A research paper focusing on the creation and application of a neural network in redshift estimation using photometric computational methods.",
-    tags: ["python", "keras", "tensorflow", "pandas", "numpy"],
-    pdf: "https://drive.google.com/file/d/1YwQ7B9eATSoJ0vtQPd-kzHGHHeeipQoG/view",
-  },
-  {
-    id: 4,
-    name: "Analysis of Cost Functions for ANNs",
-    terminal_name: "costfuncs_ann",
-    image: "/costfuncs.png",
-    description:
-      "A research paper examining the comparative performance of two different cost functions, using the MNIST dataset. Neural network written from scratch using only NumPy and Pandas.",
-    tags: ["python", "pandas", "numpy", "latex"],
-    pdf: "https://drive.google.com/file/d/1Oj0iTWaKzmvsy4kuwETxS2l28agQdVGA/view?usp=sharing",
-  },
-  {
-    id: 5,
     name: "HCP (Hardware Context Protocol)",
     terminal_name: "hcp",
     image: "/hcp.jpg",
@@ -53,7 +33,7 @@ export const projects = [
     demo: "https://www.youtube.com/watch?v=Zj-G-9aPG8w",
   },
   {
-    id: 6,
+    id: 4,
     name: "OpenAgentCLI",
     terminal_name: "openagentcli",
     image: "/openagentcli.png",
@@ -63,7 +43,7 @@ export const projects = [
     source_code: "https://github.com/SuperMK15/OpenAgentCLI",
   },
   {
-    id: 7,
+    id: 5,
     name: "Sensor Fusion Workshop",
     terminal_name: "sensor-fusion-workshop",
     image: "/sensor-fusion.png",
@@ -74,7 +54,7 @@ export const projects = [
     pdf: "https://drive.google.com/drive/folders/1uJTYJ5P7zC7NB3LOnxZfa1VnnWiUh6cI?usp=sharing",
   },
   {
-    id: 8,
+    id: 6,
     name: "Drone Tuning",
     terminal_name: "drone-tuning",
     image: "/drone-tuning.jpg",
@@ -82,6 +62,26 @@ export const projects = [
       "A comprehensive guide for tuning flight controllers of drones. Covers PID tuning, autotuning, input shaping, in-flight harmonic notch filtering using FFTs, MAGFit calibration, and windspeed estimation.",
     tags: ["controls", "pid", "fft", "harmonic-notch", "ardupilot"],
     pdf: "https://uwarg-docs.atlassian.net/wiki/x/DACM2w",
+  },
+    {
+    id: 7,
+    name: "Using ANNs to Measure Photometric Redshifts",
+    terminal_name: "photoz_ann",
+    image: "/photoredshift.png",
+    description:
+      "A research paper focusing on the creation and application of a neural network in redshift estimation using photometric computational methods.",
+    tags: ["python", "keras", "tensorflow", "pandas", "numpy"],
+    pdf: "https://drive.google.com/file/d/1YwQ7B9eATSoJ0vtQPd-kzHGHHeeipQoG/view",
+  },
+  {
+    id: 8,
+    name: "Analysis of Cost Functions for ANNs",
+    terminal_name: "costfuncs_ann",
+    image: "/costfuncs.png",
+    description:
+      "A research paper examining the comparative performance of two different cost functions, using the MNIST dataset. Neural network written from scratch using only NumPy and Pandas.",
+    tags: ["python", "pandas", "numpy", "latex"],
+    pdf: "https://drive.google.com/file/d/1Oj0iTWaKzmvsy4kuwETxS2l28agQdVGA/view?usp=sharing",
   },
   {
     id: 9,
